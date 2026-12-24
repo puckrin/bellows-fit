@@ -3,108 +3,211 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bellows — Interval timer for iPhone</title>
-<meta name="description" content="Bellows is a free interval timer for iPhone. The whole screen is the timer: colour you can read from three metres. No ads, no account. Coming soon.">
-<meta name="theme-color" content="#08090C">
-<meta property="og:title" content="Bellows — Interval timer for iPhone">
-<meta property="og:description" content="A free interval timer where the whole screen is the timer. No ads, no account. Coming soon to iPhone.">
+<title>Bellows — the better-looking interval timer</title>
+<meta name="description" content="An interval timer for HIIT, Tabata, EMOM and circuits. The whole screen changes colour with the phase, so you can read it from across the room. Free, with no account and no ads.">
+<meta name="theme-color" content="#07090d">
+<meta property="og:title" content="Bellows — the better-looking interval timer">
+<meta property="og:description" content="An interval timer for HIIT, Tabata, EMOM and circuits. Free, with no account and no ads.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://bellows.fit/">
-<link rel="canonical" href="https://bellows.fit/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308090C'/%3E%3Crect y='30' width='64' height='34' fill='%23FF7A45'/%3E%3Crect y='30' width='64' height='3' fill='%23FFA94D'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600&display=swap">
-
-<style>
-:root{
-  --ink-900:#08090C; --tx-1:#F5F7FA; --tx-2:#A3ABBA;
-  --work-hot:#FFA94D; --work-core:#FF7A45; --work-deep:#C43B1F;
-  --dsp:'Archivo',system-ui,sans-serif;
-  --ui:'Inter',system-ui,-apple-system,sans-serif;
-  --cycle:24s;
-}
-@property --c1{syntax:'<color>';inherits:true;initial-value:#FFA94D}
-@property --c2{syntax:'<color>';inherits:true;initial-value:#FF7A45}
-@property --c3{syntax:'<color>';inherits:true;initial-value:#C43B1F}
-*{box-sizing:border-box}
-html,body{height:100%}
-body{margin:0; background:var(--ink-900); color:var(--tx-1); font-family:var(--ui);
-  -webkit-font-smoothing:antialiased; overflow:hidden}
-
-/* Both copies share one fixed stage so they line up exactly. */
-.stage{position:fixed; inset:0; height:100vh; height:100svh}
-.copy{position:absolute; inset:0; display:flex; flex-direction:column; justify-content:space-between;
-  padding:max(28px,env(safe-area-inset-top)) clamp(24px,6vw,72px) max(28px,env(safe-area-inset-bottom))}
-
-/* The level: the bellows' stroke. It empties, then draws breath. */
-.level{position:absolute; left:0; right:0; bottom:0; height:100%; overflow:hidden;
-  background:linear-gradient(180deg,var(--c1) 0,var(--c2) 14%,var(--c3) 100%);
-  animation:stroke var(--cycle) cubic-bezier(.45,0,.55,1) infinite, phase var(--cycle) linear infinite}
-.level .copy{top:auto; bottom:0; height:100vh; height:100svh; color:var(--ink-900)}
-.level::before{content:""; position:absolute; left:0; right:0; top:0; height:2px; background:var(--c1); filter:brightness(1.25); opacity:.8; z-index:1}
-/* Two strokes per cycle: Ember (work), then Air (rest). The colour swaps while the level is near empty. */
-@keyframes stroke{
-  0%,100%{height:100%} 25%,75%{height:6%} 50%{height:100%}
-}
-@keyframes phase{
-  0%,23%{--c1:#FFA94D;--c2:#FF7A45;--c3:#C43B1F}
-  27%,73%{--c1:#4FCFE0;--c2:#1FA3BF;--c3:#1189A8}
-  77%,100%{--c1:#FFA94D;--c2:#FF7A45;--c3:#C43B1F}
-}
-
-.mark{font-family:var(--dsp); font-variation-settings:'wdth' 108,'wght' 800;
-  font-size:clamp(15px,1.6vw,18px); letter-spacing:.02em; display:flex; align-items:center; gap:10px}
-.mark i{display:block; width:22px; height:22px; border-radius:6px; border:2px solid currentColor; position:relative; overflow:hidden}
-.mark i::after{content:""; position:absolute; left:0; right:0; bottom:0; height:55%; background:currentColor}
-
-h1{font-family:var(--dsp); font-variation-settings:'wdth' 108,'wght' 850;
-  font-size:clamp(56px,16vw,220px); line-height:.9; letter-spacing:-.035em; margin:0 0 .18em}
-.tag{font-size:clamp(16px,2.1vw,24px); line-height:1.4; max-width:30ch; margin:0 0 6px; font-weight:500}
-.dim{opacity:.72; max-width:none}
-.base .tag{color:var(--tx-1)} .base .dim{color:var(--tx-2); opacity:1}
-
-footer{display:flex; justify-content:space-between; align-items:flex-end; gap:24px; flex-wrap:wrap;
-  font-size:13px; letter-spacing:.12em; text-transform:uppercase; font-weight:600}
-.soon{display:flex; align-items:center; gap:10px}
-.soon b{width:8px; height:8px; border-radius:50%; background:currentColor; animation:pulse 1.2s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.25}}
-
-@media (prefers-reduced-motion:reduce){
-  .level{animation:none; height:46%} .soon b{animation:none}
-}
-</style>
-<script data-goatcounter="https://bellows.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<meta property="og:image" content="https://bellows.fit/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
 </head>
 <body>
-<main class="stage">
-  <div class="copy base">
-    <div class="mark"><i></i>Bellows</div>
-    <div>
-      <h1>Bellows</h1>
-      <p class="tag">The whole screen is the timer.</p>
-      <p class="tag dim">A free interval timer. No ads. No&nbsp;account.</p>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon.webp" alt="" width="22" height="22">Bellows</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="features.html">Features</a>
+      <a href="#compare">Compare</a>
+      <a class="btn" href="#get">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-brand" aria-hidden="true"><span class="brand-ghost"><img src="img/icon.webp" alt="">Bellows</span></div>
+    <h1>Fire up your workout.</h1>
+    <p class="lede">The better-looking interval timer. Free, no account, no ads.</p>
+    <div class="hero-cta">
+      <a class="btn lg" href="#get">Get Bellows</a>
+      <a class="btn lg ghost" href="features.html">All features</a>
     </div>
-    <footer>
-      <span class="soon"><b></b>Coming soon to iPhone</span>
-      <span>bellows.fit</span>
-    </footer>
   </div>
 
-  <div class="level" aria-hidden="true">
-    <div class="copy">
-      <div class="mark"><i></i>Bellows</div>
-      <div>
-        <h1>Bellows</h1>
-        <p class="tag">The whole screen is the timer.</p>
-        <p class="tag dim">A free interval timer. No ads. No&nbsp;account.</p>
+  <div class="hero-stage" aria-hidden="false">
+    <div class="phone side l"><img src="img/warmup.webp" alt="Bellows warm-up phase: the screen is amber, 52 seconds to go." width="800" height="1740"></div>
+    <div class="phone">
+      <div class="screen live" data-live data-phase="work">
+        <img class="live-fallback" src="img/work.webp" alt="Bellows work phase: an orange field draining down the screen behind a large 0:18 countdown." width="800" height="1740">
       </div>
-      <footer>
-        <span class="soon"><b></b>Coming soon to iPhone</span>
-        <span>bellows.fit</span>
-      </footer>
+    </div>
+    <div class="phone side r"><img src="img/rest.webp" alt="Bellows rest phase: the screen is teal, 9 seconds of rest left." width="800" height="1740"></div>
+  </div>
+</section>
+
+<!-- GLANCE -->
+<section class="sec" id="glance">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <h2>The colour tells you the phase.</h2>
+      <p class="lede">Your phone is usually a few metres away, on the floor or against a wall. So the whole screen changes colour with the phase, and the numbers only confirm it.</p>
+    </div>
+
+    <div class="phases">
+      <figure class="rv">
+        <div class="phone"><img src="img/warmup.webp" alt="Warm-up: an amber screen, 0:52." loading="lazy" width="800" height="1740"></div>
+        <figcaption><b>AMBER</b><p>Shown during warm-up and the get-ready countdown.</p></figcaption>
+      </figure>
+      <figure class="rv d1">
+        <div class="phone"><img src="img/work-split.webp" alt="Work: the orange level passing through the numerals of 0:21, which flip from light to dark." loading="lazy" width="800" height="1740"></div>
+        <figcaption><b>EMBER</b><p>Shown during work. The colour drains downwards as the interval runs out, and the digits flip from light to dark as the level passes through them.</p></figcaption>
+      </figure>
+      <figure class="rv d2">
+        <div class="phone"><img src="img/rest.webp" alt="Rest: a teal screen, 0:09." loading="lazy" width="800" height="1740"></div>
+        <figcaption><b>AIR</b><p>Shown during rest. You can tell it’s rest from across the room.</p></figcaption>
+      </figure>
     </div>
   </div>
+</section>
+
+<!-- LANDSCAPE / DRAIN -->
+<section class="sec" id="drain">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>The screen empties as time runs out.</h2>
+      <p class="lede">A bellows pumps air into a fire. It empties as you squeeze, then fills again. The timer works the same way: each interval starts as a full screen of colour that drains away, so you can see how long is left without reading anything.</p>
+    </div>
+    <div class="wide rv">
+      <div class="phone land"><img src="img/landscape.webp" alt="Bellows in landscape: the countdown 0:21 set huge, the orange level passing through the digits." loading="lazy" width="1500" height="690"></div>
+      <p class="cap">Landscape is fully supported, for a phone propped on a bench or the floor.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BUILD -->
+<section class="sec" id="build">
+  <div class="wrap">
+    <div class="split">
+      <div class="text rv">
+        <h2>Start from a template or build your own.</h2>
+        <p class="lede">Tabata, Classic HIIT, 45/15, EMOM and Sprint are ready to start. For anything else, build it from blocks (warm-up, work, rest, rounds and cool-down) and drag their edges to set the time.</p>
+        <ul class="points">
+          <li><b>Drag a block’s edge</b> to set its length, or tap the number and type it.</li>
+          <li><b>Name any work block</b> for circuits, like BURPEES or MOUNTAIN CLIMBERS. The name shows on the timer, and Bellows can say it aloud, announcing the next station during the rest before it.</li>
+          <li><b>Save it,</b> and tomorrow it’s one tap from the home screen.</li>
+        </ul>
+        <p style="margin-top:28px"><a class="btn ghost" href="features.html#builder">How the builder works</a></p>
+      </div>
+      <div class="stack rv d1" style="grid-template-columns:1fr 1fr">
+        <div class="phone"><img src="img/firstrun.webp" alt="First launch: Tabata, Classic HIIT, 45/15, EMOM and Sprint ready to start with one tap." loading="lazy" width="800" height="1740"></div>
+        <div class="phone"><img src="img/builder-tabata.webp" alt="The builder: a Tabata made of a Work block and a Rest block, repeated x8." loading="lazy" width="800" height="1740"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VOICE -->
+<section class="sec" id="voice">
+  <div class="wrap">
+    <div class="split">
+      <div class="text rv">
+        <p class="quote">Nice one.</p>
+        <p class="lede">Bellows doesn’t shout or motivate. It says WORK and REST, and at the end it shows your rounds and your time.</p>
+        <ul class="points">
+          <li><b>Three sound packs.</b> Clean and tonal, Gym for cutting through loud music, or Silent.</li>
+          <li><b>It never pauses your music.</b> Cues mix over Spotify instead of stopping it.</li>
+          <li><b>Locked screen or phone in a pocket:</b> it keeps time and keeps playing the cues.</li>
+        </ul>
+      </div>
+      <div class="phone rv d1"><img src="img/completion.webp" alt="Completion screen: “Nice one.” 8 rounds, 8:30 elapsed. Repeat or Done." loading="lazy" width="800" height="1740"></div>
+    </div>
+  </div>
+</section>
+
+<!-- DUO -->
+<section class="sec" id="duo">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Folded or open, it fits.</h2>
+      <p class="lede">On the iPhone Duo the timer works around the camera on the folded screen and uses the full width when it’s open.</p>
+    </div>
+    <div class="foldable rv">
+      <div class="phone fold"><img src="img/duo-folded-work.webp" alt="Bellows on the folded iPhone Duo: WORK, 0:18, with the controls clear of the camera." loading="lazy" width="700" height="1018"></div>
+      <div class="phone open"><img src="img/duo-open-work.webp" alt="Bellows on the open iPhone Duo: the countdown set across the wide screen, the orange level passing through the digits." loading="lazy" width="1400" height="995"></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section class="sec" id="compare">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>How other timers make money.</h2>
+      <p class="lede">Four popular interval timers, as their App Store listings describe them in October 2026. They’re good apps with plenty of happy users. They just pay for themselves differently.</p>
+    </div>
+    <div class="table-wrap rv">
+      <table>
+        <thead><tr><th>App</th><th>How it makes money</th><th>Ads</th><th>Developer-declared data use</th></tr></thead>
+        <tbody>
+          <tr><td>Tabata Stopwatch Pro<small>“Tabata Timer and HIIT Timer”</small></td><td>Free tier limits workouts per week. Pro is $19.99.</td><td>Yes</td><td>Used to track you: location, identifiers, usage, diagnostics</td></tr>
+          <tr><td>Seconds<small>Runloop</small></td><td>Free to download. Each timer you build locks after one run until you pay $7.99.</td><td>None listed</td><td>Email address and user ID linked to you</td></tr>
+          <tr><td>Intervals<small>HIIT Apps</small></td><td>Free, then PRO or membership: ten purchase options from $1.99 to $34.99.</td><td>None listed</td><td>Usage data used to track you</td></tr>
+          <tr><td>Interval Timer<small>Float Tech</small></td><td>Free, then a Premium Pass that renews monthly, or a lifetime pass.</td><td>None listed</td><td>Usage and crash data, not linked to you</td></tr>
+          <tr class="us"><td>Bellows</td><td>Free. Everything included.</td><td>Never</td><td>None collected</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note rv">Sourced from each app’s US App Store listing, checked 23 October 2026. Prices and privacy labels are as the developers declare them and change over time. <a href="features.html#compare">Sources and notes</a>.</p>
+  </div>
+</section>
+
+<!-- FEATURES TEASER -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <h2>The details that matter mid-workout.</h2>
+      <p class="lede">A ribbon across the top shows the whole workout. LOCK stops stray touches, and you hold to release it. A Live Activity keeps the countdown on your Lock Screen.</p>
+      <p style="margin-top:32px"><a class="btn lg" href="features.html">All features</a></p>
+    </div>
+    <div class="stack rv" style="margin-top:clamp(40px,6vw,72px)">
+      <div class="phone"><img src="img/lock.webp" alt="Lock: a pill reading LOCKED · HOLD TO UNLOCK, half filled." loading="lazy" width="800" height="1740"></div>
+      <div class="phone"><img src="img/rest-light.webp" alt="Rest phase on a light background, with the session ribbon across the top." loading="lazy" width="800" height="1740"></div>
+      <div class="phone"><img src="img/builder-classic.webp" alt="Builder with warm-up, rounds and cool-down blocks." loading="lazy" width="800" height="1740"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="get">
+  <div class="wrap">
+    <img class="icon" src="img/icon.webp" alt="Bellows app icon" width="96" height="96">
+    <h2>Free, and it stays free.</h2>
+    <p class="lede center" style="margin-top:22px">Bellows is coming to iPhone first, with Android to follow.</p>
+    <div class="hero-cta">
+      <!-- TODO: swap for the App Store badge / TestFlight link once there is one. -->
+      <a class="btn lg" href="#get" aria-disabled="true">Coming soon to iPhone</a>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Bellows · <a href="https://seriousmoonlight.co.uk">Serious Moonlight</a></span>
+    <nav aria-label="Footer"><a href="features.html">Features</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+  </div>
+</footer>
+
 </body>
 </html>

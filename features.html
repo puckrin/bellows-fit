@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Features — Bellows</title>
+<meta name="description" content="Everything in Bellows, in detail: the colour-field timer, sound and haptics, lock-screen reliability, the workout builder, privacy, and how it compares.">
+<meta name="theme-color" content="#07090d">
+<meta property="og:title" content="Bellows features">
+<meta property="og:description" content="A free interval timer with no account and no ads. Every feature, with screenshots.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://bellows.fit/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon.webp" alt="" width="22" height="22">Bellows</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="features.html" aria-current="page">Features</a>
+      <a href="index.html#compare">Compare</a>
+      <a class="btn" href="index.html#get">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="wrap">
+    <h1>Everything Bellows does.</h1>
+    <p class="lede">Bellows tells you when to work and when to rest. This page covers how, screen by screen.</p>
+  </div>
+</section>
+
+<div class="subnav">
+  <div class="wrap">
+    <a href="#timer">The timer</a>
+    <a href="#sound">Sound &amp; haptics</a>
+    <a href="#locked">Locked &amp; in a pocket</a>
+    <a href="#builder">Builder</a>
+    <a href="#library">Library</a>
+    <a href="#appearance">Light &amp; dark</a>
+    <a href="#duo">iPhone Duo</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#compare">Compare</a>
+    <a href="#later">Not in v1</a>
+  </div>
+</div>
+
+<!-- TIMER -->
+<section class="sec feat" id="timer">
+  <div class="wrap">
+    <div class="split">
+      <div class="text rv">
+        <h2>A timer you can read from across the room.</h2>
+        <p class="lede">The timer screen is designed for a phone two to four metres away. If you can see the colour, you know which phase you’re in.</p>
+        <ul class="points">
+          <li><b>Colour shows the phase.</b> Amber for get ready, orange for work, teal for rest. These colours aren’t used for anything else in the app.</li>
+          <li><b>A field that empties.</b> The coloured level drains as the interval runs. The digits invert where the level crosses them, so they stay readable at every height.</li>
+          <li><b>Large digits.</b> The time remaining is the biggest thing on screen, and the phase is always written out too, so colour is never the only signal.</li>
+          <li><b>The last three seconds</b> pulse with the beat, then the screen changes to the next phase.</li>
+        </ul>
+      </div>
+      <div class="stack rv d1" style="grid-template-columns:1fr 1fr">
+        <div class="phone"><img src="img/work.webp" alt="Work phase, orange field draining behind 0:18." loading="lazy" width="800" height="1740"></div>
+        <div class="phone"><img src="img/rest-late.webp" alt="Rest phase, teal field nearly drained behind 0:04." loading="lazy" width="800" height="1740"></div>
+      </div>
+    </div>
+
+    <div class="facts rv">
+      <div><h4>Round position</h4><p>ROUND 3 / 8 is shown during work and rest. Warm-up and cool-down aren’t rounds, so it’s hidden there.</p></div>
+      <div><h4>Next up</h4><p>A line under the numerals shows what comes next, for example “Next · Rest 20s”.</p></div>
+      <div><h4>Session ribbon</h4><p>A thin band across the top shows the whole workout, one stripe per block, with the part you’ve done lit up. It’s on by default and can be switched off.</p></div>
+      <div><h4>Skip</h4><p>Two large buttons skip back or forward a phase.</p></div>
+      <div><h4>Station names</h4><p>Name a work block and its name replaces WORK on the timer: BURPEES, then MOUNTAIN CLIMBERS. On the rest before a station, its name is shown large so you know where to go next.</p></div>
+      <div><h4>Landscape</h4><p>Landscape has its own layout rather than a stretched portrait one.</p></div>
+    </div>
+
+    <div class="duo rv">
+      <div class="phone"><img src="img/circuit-work.webp" alt="A named station: BURPEES, 0:28, round 1 of 3." loading="lazy" width="800" height="1740"></div>
+      <div class="phone"><img src="img/circuit-rest.webp" alt="The rest before the next station: REST 0:15, then NEXT, MOUNTAIN CLIMBERS in large type." loading="lazy" width="800" height="1740"></div>
+    </div>
+    <p class="cap rv">A named station, and the rest that announces the next one.</p>
+
+    <div class="wide rv" style="margin-top:56px">
+      <div class="phone land"><img src="img/landscape-circuit.webp" alt="Landscape: a labelled station, BURPEES, 0:45, with the next rest shown above." loading="lazy" width="1500" height="690"></div>
+      <p class="cap">Landscape with a named station. The name sits beside the numerals.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOUND -->
+<section class="sec feat" id="sound">
+  <div class="wrap">
+    <div class="split flip">
+      <div class="stack rv" style="grid-template-columns:1fr 1fr">
+        <div class="phone"><img src="img/rest-late.webp" alt="Rest phase, four seconds left, the teal level nearly drained." loading="lazy" width="800" height="1740"></div>
+        <div class="phone"><img src="img/beat.webp" alt="The timer at 0:03, white digits on an orange field." loading="lazy" width="800" height="1740"></div>
+      </div>
+      <div class="text rv d1">
+        <h2>Every phase change has a cue.</h2>
+        <ul class="points">
+          <li><b>A 3-2-1 countdown before every change,</b> then a rising tone into work and a falling tone into rest.</li>
+          <li><b>Three sound packs:</b> Clean (soft and tonal), Gym (sharp and percussive, built to cut through loud music) and Silent.</li>
+          <li><b>Your music keeps playing.</b> Cues play over Spotify or a podcast instead of pausing it.</li>
+          <li><b>Final-round announcement</b> and a completion tone. Optional spoken labels that say the next station’s name during the rest.</li>
+          <li><b>Haptics</b> on the beat and at every phase change while the screen is on; iPhone doesn’t allow them in the background. Cue volume is adjustable, and haptics and spoken labels can each be switched off.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCKED -->
+<section class="sec feat" id="locked">
+  <div class="wrap">
+    <div class="split">
+      <div class="text rv">
+        <h2>It keeps running when the screen locks.</h2>
+        <p class="lede">This is what lets you train with the phone in a pocket or on a shelf.</p>
+        <ul class="points">
+          <li><b>Locked screen or another app in front:</b> the session keeps running and the cues keep playing, through the speaker or headphones.</li>
+          <li><b>Accurate when you return.</b> Time is measured against the wall clock rather than counted tick by tick, so the timer is where it should be when you come back to the app.</li>
+          <li><b>Lock Screen and Dynamic Island:</b> a live countdown, the workout name and the time your session ends. iOS asks permission the first time, and Settings has a switch to turn it off.</li>
+          <li><b>Hold to unlock.</b> Tap LOCK and the screen ignores stray touches. To release it, hold the pill until it fills, so a stray touch can’t pause or end your set.</li>
+          <li><b>Keep screen awake</b> is on by default, on the timer screen only.</li>
+        </ul>
+        <p class="note" style="margin-top:24px">One limit: on iPhone the Silent pack plays no audio, so nothing keeps the session alive in the background and it only works with the screen on. Bellows says so where you choose the pack.</p>
+      </div>
+      <div class="phone rv d1"><img src="img/lock.webp" alt="The lock pill half filled: LOCKED · HOLD TO UNLOCK." loading="lazy" width="800" height="1740"></div>
+    </div>
+  </div>
+</section>
+
+<!-- BUILDER -->
+<section class="sec feat" id="builder">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>A workout is a stack of blocks.</h2>
+      <p class="lede">A workout is made of warm-up, work, rest, round group and cool-down blocks. That covers Tabata, HIIT, EMOM, circuits and pyramids.</p>
+    </div>
+    <div class="stack rv" style="margin-top:clamp(40px,6vw,72px)">
+      <div class="phone"><img src="img/builder-classic.webp" alt="Builder: Classic HIIT, 8:30, with a warm-up, a repeat group of six rounds and a cool-down. The list runs past the bottom and fades." loading="lazy" width="800" height="1740"></div>
+      <div class="phone"><img src="img/builder-classic-fit.webp" alt="The same workout after FIT TO SCREEN: every block is shorter and the whole workout is in view." loading="lazy" width="800" height="1740"></div>
+      <div class="phone"><img src="img/builder-add.webp" alt="The Add block sheet: Work, Rest, Repeat group, Warm-up and Cool-down." loading="lazy" width="800" height="1740"></div>
+    </div>
+    <div class="facts rv">
+      <div><h4>Set the time</h4><p>Drag a block’s bottom edge to set its length: five-second steps when you drag fast, single seconds when you drag slowly. Or tap the number and type it.</p></div>
+      <div><h4>Editable values are outlined</h4><p>Durations and names sit in a small outlined chip, so it’s clear what you can tap.</p></div>
+      <div><h4>Fit to screen</h4><p>A long workout scrolls, with a fade at the edge to show there’s more. FIT TO SCREEN shrinks the blocks so the whole workout is in view. If every block is already at its minimum height and it still doesn’t fit, the button turns amber.</p></div>
+      <div><h4>Add a block</h4><p>+ ADD BLOCK opens a sheet with Work, Rest, Repeat group, Warm-up and Cool-down, each with a starting length.</p></div>
+      <div><h4>Live total</h4><p>The header shows the total time and updates as you build.</p></div>
+      <div><h4>Rounds</h4><p>Each repeat group has a stepper for the number of rounds, and an optional rest between rounds. Hold its REPEAT header to duplicate or delete the whole group.</p></div>
+      <div><h4>Reorder and duplicate</h4><p>Lift a block by its grip and the others move out of the way. Blocks and whole workouts can be duplicated.</p></div>
+      <div><h4>Station names</h4><p>Optional names for circuit stations. Workouts without names show no empty fields.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LIBRARY -->
+<section class="sec feat" id="library">
+  <div class="wrap">
+    <div class="split flip">
+      <div class="stack rv" style="grid-template-columns:1fr 1fr">
+        <div class="phone"><img src="img/firstrun.webp" alt="First launch with five templates listed." loading="lazy" width="800" height="1740"></div>
+        <div class="phone"><img src="img/home-dark.webp" alt="Saved workouts as little stacks of blocks." loading="lazy" width="800" height="1740"></div>
+      </div>
+      <div class="text rv d1">
+        <h2>Open the app and start.</h2>
+        <ul class="points">
+          <li><b>No onboarding.</b> The first thing you see is five ready-made workouts. Pick one and it starts after a three-second countdown.</li>
+          <li><b>Templates:</b> Tabata, Classic HIIT, 45/15, EMOM and Sprint. Each opens as a copy, so editing one doesn’t change the template.</li>
+          <li><b>Saved workouts</b> show their structure as a small stack of blocks, with the total time beside it. Starred workouts are listed first.</li>
+          <li><b>Hold a workout</b> to edit it before you start, without saving the change.</li>
+          <li><b>Deleting a workout</b> shows an Undo toast instead of a confirmation dialog.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPEARANCE -->
+<section class="sec feat" id="appearance">
+  <div class="wrap">
+    <div class="split">
+      <div class="text rv">
+        <h2>Light or dark, set for the timer.</h2>
+        <p class="lede">Dark is easier on the eyes in a dim room and light is easier to read in bright sun, so the timer’s background is its own setting, separate from the rest of the app.</p>
+        <ul class="points">
+          <li><b>System, Light or Dark</b> for the timer, independently of the app’s theme.</li>
+          <li><b>Reduce motion</b> follows your phone’s setting, and you can override it.</li>
+          <li><b>Neutral interface.</b> Buttons and text are black, white or grey, so the phase colours keep their meaning.</li>
+        </ul>
+      </div>
+      <div class="stack rv d1" style="grid-template-columns:1fr 1fr">
+        <div class="phone"><img src="img/work-light.webp" alt="Work phase on a light background." loading="lazy" width="800" height="1740"></div>
+        <div class="phone"><img src="img/rest-light.webp" alt="Rest phase on a light background." loading="lazy" width="800" height="1740"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DUO -->
+<section class="sec feat" id="duo">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Folded or open, it fits.</h2>
+      <p class="lede">The folded screen is nearly square and has the camera in a strip down the right edge. Unfolded, it’s a wide landscape screen. Bellows lays out for both.</p>
+    </div>
+    <div class="foldable rv">
+      <div class="phone fold"><img src="img/duo-folded-work.webp" alt="Bellows on the folded iPhone Duo: WORK, 0:18, with the controls clear of the camera." loading="lazy" width="700" height="1018"></div>
+      <div class="phone open"><img src="img/duo-open-work.webp" alt="Bellows on the open iPhone Duo: the countdown set across the wide screen, the orange level passing through the digits." loading="lazy" width="1400" height="995"></div>
+    </div>
+    <div class="facts rv">
+      <div><h4>Clear of the camera</h4><p>Folded, the session ribbon starts below the camera and LOCK sits clear of it, so nothing is hidden.</p></div>
+      <div><h4>The wide screen</h4><p>Unfolded, the timer uses the landscape layout across the whole width. Home, the builder and the sheets stay in a phone-width column instead of stretching.</p></div>
+      <div><h4>Live Activity</h4><p>The Live Activity has a compact layout for the Duo’s narrow island.</p></div>
+    </div>
+    <div class="foldable rv">
+      <div class="phone fold"><img src="img/duo-folded-home.webp" alt="The library on the folded iPhone Duo." loading="lazy" width="700" height="1018"></div>
+      <div class="phone open"><img src="img/duo-open-home.webp" alt="The library on the open iPhone Duo, in a phone-width column." loading="lazy" width="1400" height="995"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVACY -->
+<section class="sec feat" id="privacy">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Nothing leaves your phone.</h2>
+      <p class="lede">Workouts and session history are stored on the device. There’s no account and no server.</p>
+    </div>
+    <div class="facts rv">
+      <div><h4>No account</h4><p>There’s no sign-in, no cloud sync and no server holding your data.</p></div>
+      <div><h4>No analytics or tracking</h4><p>No ad networks, no analytics SDKs and no crash-reporting service in the app.</p></div>
+      <div><h4>Works offline</h4><p>Nothing needs a connection. The only network use is the App Store’s own purchase flow for the optional tip jar.</p></div>
+      <div><h4>Few permissions</h4><p>It doesn’t ask for your location, contacts, camera or health data. iOS asks once for Live Activities.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section class="sec feat" id="compare">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>How the popular timers compare.</h2>
+      <p class="lede">Four popular interval timers, as their App Store listings describe them. They’re capable apps with plenty of happy users. The differences are in how they’re paid for.</p>
+    </div>
+    <div class="table-wrap rv">
+      <table>
+        <thead><tr><th>App</th><th>Upfront</th><th>Paid options</th><th>Ads</th></tr></thead>
+        <tbody>
+          <tr><td>Tabata Stopwatch Pro<small>Anuj Seth</small></td><td>Free</td><td>Pro $19.99; Pro subscription $19.99. Free tier limits workouts every 7 days.</td><td>Contains advertising</td></tr>
+          <tr><td>Seconds Interval Timer<small>Runloop Ltd</small></td><td>Free</td><td>“Advanced Version” $7.99. Each timer locks after one run until purchased. Seconds Pro is a separate $7.99 app.</td><td>None listed</td></tr>
+          <tr><td>Intervals<small>HIIT Apps Sp. z o.o.</small></td><td>Free</td><td>Ten purchase options, $1.99 to $34.99, including PRO and memberships.</td><td>None listed</td></tr>
+          <tr><td>Interval Timer<small>Float Tech, LLC</small></td><td>Free</td><td>Premium Pass renewing monthly after a trial; lifetime pass (€17.99 to €34.99 on the German store).</td><td>None listed</td></tr>
+          <tr class="us"><td>Bellows</td><td>Free</td><td>None. Everything is included.</td><td>Never</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note rv">
+      Checked 23 October 2026 on the App Store listings for
+      <a href="https://apps.apple.com/us/app/-/id664563975">Tabata Stopwatch Pro</a>,
+      <a href="https://apps.apple.com/app/seconds-interval-timer/id475816966">Seconds</a>,
+      <a href="https://apps.apple.com/us/app/-/id1531963107">Intervals</a> and
+      <a href="https://apps.apple.com/DE/app/id1124297113">Interval Timer</a>.
+      “None listed” means the listing doesn’t mention ads. Privacy details are the developers’ own declarations, which Apple doesn’t verify. Prices and terms change, so check the listings.
+    </p>
+  </div>
+</section>
+
+<!-- NOT YET -->
+<section class="sec feat" id="later">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>What Bellows doesn’t do yet, and what it won’t.</h2>
+      <p class="lede">Some of these are planned. Some are not.</p>
+    </div>
+    <div class="nots rv">
+      <div><b>Android <span class="tag">Next</span></b><span>iPhone first. Android follows, with the same features.</span></div>
+      <div><b>History &amp; streaks <span class="tag">Later</span></b><span>Finished sessions are already saved on your phone, so history will include them when it arrives.</span></div>
+      <div><b>Apple Watch &amp; Health <span class="tag">Later</span></b><span>Considered for a later version.</span></div>
+      <div><b>Accounts &amp; sync <span class="tag">Never</span></b><span>Bellows works without them and will keep working without them.</span></div>
+      <div><b>Exercise videos &amp; plans <span class="tag">Never</span></b><span>Those are different products. Bellows is a timer.</span></div>
+      <div><b>Ads &amp; subscriptions <span class="tag">Never</span></b><span>Bellows stays free.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="get">
+  <div class="wrap">
+    <img class="icon" src="img/icon.webp" alt="Bellows app icon" width="96" height="96">
+    <h2>Free, and it stays free.</h2>
+    <p class="lede center" style="margin-top:22px">Bellows is coming to iPhone first, with Android to follow.</p>
+    <div class="hero-cta">
+      <!-- TODO: swap for the App Store badge / TestFlight link once there is one. -->
+      <a class="btn lg" href="#get" aria-disabled="true">Coming soon to iPhone</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Bellows · <a href="https://seriousmoonlight.co.uk">Serious Moonlight</a></span>
+    <nav aria-label="Footer"><a href="features.html">Features</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+  </div>
+</footer>
+
+</body>
+</html>

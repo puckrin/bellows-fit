@@ -1,6 +1,6 @@
 # bellows.fit
 
-Holding page for [Bellows](https://bellows.fit), an interval timer for iPhone. One static `index.html`, no build step.
+Website for [Bellows](https://bellows.fit), an interval timer for iPhone. One static `index.html`, no build step.
 
 ## Hosting (GitHub Pages)
 
